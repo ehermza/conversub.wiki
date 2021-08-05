@@ -4,7 +4,7 @@ Esta app procesa los archivos de subtitulos de película SRT para convertirlos e
  Es necesario compilar con makefile y ejecutar desde la terminal de Linux.
 Example:
 >./convertir -c 23.97 -i titanic.srt
-
+![](https://ehermza.files.wordpress.com/2008/04/sub-eze.png)
 Lenguaje: C
 
 Compilador: makefile
@@ -12,4 +12,3 @@ Compilador: makefile
 Author: EHERMZA
 
 Date Created: 05-2008
-![](https://ehermza.files.wordpress.com/2008/04/sub-eze.png)
