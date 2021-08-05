@@ -1,6 +1,6 @@
 CONVERSUB 
-Esta app procesa los archivos de subtitulos de película SRT para convertirlos en el formato opuesto SUB y viceversa 
- Adecuado para ejecutar a través de la terminal de Linux.
+Esta app procesa los archivos de subtitulos de película SRT para convertirlos en el formato opuesto SUB y viceversa.
+ Es necesario compilar con makefile y ejecutar desde la terminal de Linux.
 Example:
 >./convertir -c 23.97 -i titanic.srt
 Lenguaje: C
